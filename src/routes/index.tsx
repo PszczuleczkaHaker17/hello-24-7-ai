@@ -98,7 +98,8 @@ function Hero() {
           </h1>
           <p className="text-lg lg:text-xl text-muted-foreground mb-10 leading-relaxed max-w-xl">
             Gdy recepcja nie odbiera, połączenie przejmuje asystentka głosowa AI. Odpowiada na pytania
-            o ceny i godziny, zapisuje pacjenta na wizytę i wpisuje ją do kalendarza kliniki. Działa na
+            o ceny i godziny, zapisuje pacjenta na wizytę — w Waszym systemie gabinetowym, jeśli ma
+            integrację, albo w osobnym kalendarzu z oknami, które wydzielicie. Działa na
             Twoim obecnym numerze.
           </p>
 
@@ -115,8 +116,8 @@ function Hero() {
             </a>
           </div>
           <p className="mt-4 text-sm text-muted-foreground max-w-md">
-            Zadzwoń teraz i umów się jak pacjent — odbierze asystentka demo. Albo umów 15 min, a
-            zadzwoni do Ciebie.
+            Zadzwoń teraz i umów się jak pacjent — odbierze asystentka demo. Albo umów 15 minut rozmowy
+            ze mną.
           </p>
           <p className="mt-8 text-sm font-medium text-ink/80">
             14 dni testu za 0 zł · Płacisz dopiero, gdy asystentka umówi 3 wizyty · Bez zmiany numeru
@@ -144,7 +145,7 @@ function Demo() {
   const points = [
     "Recepcja zamknięta, telefon odbiera asystentka",
     "Pacjent umawia się na konkretny termin",
-    "Wizyta od razu pojawia się w kalendarzu kliniki",
+    "Wizyta od razu trafia do kalendarza z oknami, które wydzieliliście",
   ];
 
   return (
@@ -222,7 +223,8 @@ function Demo() {
             </a>
           </div>
           <p className="mt-4 text-sm text-muted-foreground max-w-md mx-auto">
-            Nagranie to jedno. Najlepiej przekonasz się, gdy asystentka zadzwoni do Ciebie.
+            Nagranie to jedno. Najlepiej zadzwoń sam: {DEMO_PHONE_LABEL} — odbierze przykładowy gabinet
+            Uśmiech. Umów się jak pacjent, który dzwoni o 21:00.
           </p>
         </div>
       </div>
@@ -275,7 +277,7 @@ function HowItWorks() {
     },
     {
       title: "Rano recepcja widzi nowe wizyty w kalendarzu",
-      body: "Z imieniem, numerem telefonu i notatką.",
+      body: "Z imieniem, numerem telefonu i rodzajem wizyty — w Waszym systemie albo w osobnym kalendarzu.",
     },
   ];
 
@@ -498,7 +500,7 @@ function Pricing() {
   const included = [
     "Odbieranie połączeń 24/7, 7 dni w tygodniu",
     "Odpowiedzi na pytania o ceny i godziny",
-    "Zapisywanie wizyt w kalendarzu kliniki",
+    "Zapisywanie wizyt (integracja z systemem gabinetowym, jeśli to możliwe)",
     "Przekazywanie spraw do recepcji",
     "Wsparcie i poprawki odpowiedzi — bez dodatkowych opłat",
   ];
@@ -690,8 +692,8 @@ function FinalCta() {
           Sprawdź, jak Twoja klinika brzmiałaby przez telefon o 21:00
         </h2>
         <p className="text-muted-foreground text-lg max-w-2xl mx-auto leading-relaxed">
-          15 minut. Pokażę, jak działa asystentka, a potem zadzwoni ona na Twój telefon — spróbujesz
-          umówić się jak pacjent. Jeśli to nie dla Twojej kliniki, powiem to wprost.
+          15 minut. Ustawię asystentkę na Waszym cenniku, zadzwonisz do niej jak pacjent i sam ocenisz.
+          Jeśli to nie dla Twojej kliniki, powiem to wprost.
         </p>
         <div className="mt-8 flex flex-col items-center">
           <a href={DEMO_PHONE_HREF} className={DEMO_BTN_CLASS}>
