@@ -119,7 +119,7 @@ function Hero() {
             zadzwoni do Ciebie.
           </p>
           <p className="mt-8 text-sm font-medium text-ink/80">
-            Bez zmiany numeru · Bez umowy długoterminowej · Start w 5 dni roboczych
+            14 dni testu za 0 zł · Płacisz dopiero, gdy asystentka umówi 3 wizyty · Bez zmiany numeru
           </p>
         </div>
 
@@ -527,7 +527,10 @@ function Pricing() {
               </div>
               <p className="mt-2 text-medical-100 font-medium">ta cena zostaje z Tobą na stałe</p>
               <p className="mt-6 text-xl font-bold">
-                1490 zł <span className="font-normal text-slate-300">— wdrożenie, jednorazowo</span>
+                1490 zł{" "}
+                <span className="font-normal text-slate-300">
+                  — wdrożenie, jednorazowo, płatne dopiero po udanym teście
+                </span>
               </p>
               <p className="mt-4 text-sm text-medical-100 bg-white/5 border border-medical-600/25 rounded-xl px-4 py-3 leading-relaxed">
                 <span className="font-bold">500 minut</span> rozmów w abonamencie, każda kolejna minuta
@@ -550,16 +553,17 @@ function Pricing() {
               </ul>
               <div className="mb-6 p-4 rounded-2xl bg-medical-50 border border-medical-100">
                 <p className="text-medical-700 text-sm leading-relaxed">
-                  <span className="font-bold">Gwarancja pierwszego miesiąca:</span> jeśli w ciągu 30
-                  dni od startu asystentka nie zapisze co najmniej 3 wizyt, zwracamy abonament za ten
-                  miesiąc.
+                  <span className="font-bold">Najpierw 14 dni testu za 0 zł.</span> Uruchamiam
+                  asystentkę na danych Twojej kliniki. Jeśli w 14 dni zapisze co najmniej 3 wizyty,
+                  przechodzisz na warunki programu startowego. Jeśli nie, wyłączamy przekierowanie i
+                  nic nie płacisz.
                 </p>
               </div>
               <p className="mb-6 text-sm text-muted-foreground">
                 Bez umowy długoterminowej. Wypowiedzenie z miesięcznym wyprzedzeniem, mailowo.
               </p>
               <a href={CTA_HREF} className={`${CTA_CLASS} w-full px-4`}>
-                {CTA_LABEL}
+                Zacznij 14-dniowy test
               </a>
             </div>
           </div>
